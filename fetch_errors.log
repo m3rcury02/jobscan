@@ -1,57 +1,3 @@
-2026-09-11T14:15:13.233411+05:30	Freshworks	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/freshworks/jobs?content=true
-2026-09-11T14:15:17.980702+05:30	Gojek India	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gojek/jobs?content=true
-2026-09-11T14:15:18.116947+05:30	Great Learning	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/greatlearning/jobs?content=true
-2026-09-11T14:15:18.121211+05:30	Gupshup	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gupshup/jobs?content=true
-2026-09-11T14:15:18.144375+05:30	Happay	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/happay/jobs?content=true
-2026-09-11T14:15:18.208520+05:30	Happiest Minds	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/happiestminds/jobs?content=true
-2026-09-11T14:15:18.309496+05:30	Hasura	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hasura/jobs?content=true
-2026-09-11T14:15:18.551666+05:30	Healthplix	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/healthplix/jobs?content=true
-2026-09-11T14:15:18.701937+05:30	Helpshift	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/helpshift/jobs?content=true
-2026-09-11T14:15:18.761919+05:30	iNeuron	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ineuron/jobs?content=true
-2026-09-11T14:15:18.889974+05:30	Innovaccer	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/innovaccer/jobs?content=true
-2026-09-11T14:15:19.237468+05:30	Juspay	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/juspay/jobs?content=true
-2026-09-11T14:15:19.381664+05:30	Kapture CRM	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kapture/jobs?content=true
-2026-09-11T14:15:24.131554+05:30	Konversai	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/konversai/jobs?content=true
-2026-09-11T14:15:24.316094+05:30	Kredx	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kredx/jobs?content=true
-2026-09-11T14:15:24.324612+05:30	LatentView Analytics	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/latentview/jobs?content=true
-2026-09-11T14:15:24.332964+05:30	LeadSquared	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/leadsquared/jobs?content=true
-2026-09-11T14:15:24.390739+05:30	Lenskart	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/lenskart/jobs?content=true
-2026-09-11T14:15:24.456255+05:30	Mad Street Den	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/madstreetden/jobs?content=true
-2026-09-11T14:15:24.759597+05:30	Mamaearth	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/mamaearth/jobs?content=true
-2026-09-11T14:15:24.939052+05:30	Mintifi	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/mintifi/jobs?content=true
-2026-09-11T14:15:25.155055+05:30	MoEngage	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/moengage/jobs?content=true
-2026-09-11T14:15:25.155198+05:30	Moxo	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/moxo/jobs?content=true
-2026-09-11T14:15:25.399289+05:30	Mu Sigma	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/mu-sigma/jobs?content=true
-2026-09-11T14:15:25.553385+05:30	Navi Technologies	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/navi/jobs?content=true
-2026-09-11T14:15:30.268868+05:30	Netcore Cloud	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/netcorecloud/jobs?content=true
-2026-09-11T14:15:30.442487+05:30	Niramai	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/niramai/jobs?content=true
-2026-09-11T14:15:30.658050+05:30	Niyo	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/niyo/jobs?content=true
-2026-09-11T14:15:30.678533+05:30	Numberz	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/numberz/jobs?content=true
-2026-09-11T14:15:30.703835+05:30	Open Financial	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/open-financial/jobs?content=true
-2026-09-11T14:15:31.084250+05:30	Perfios	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/perfios/jobs?content=true
-2026-09-11T14:15:31.150233+05:30	Portea Medical	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/portea/jobs?content=true
-2026-09-11T14:15:31.306776+05:30	Practo	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/practo/jobs?content=true
-2026-09-11T14:15:31.407519+05:30	Progcap	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/progcap/jobs?content=true
-2026-09-11T14:15:31.640017+05:30	Purplle	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/purplle/jobs?content=true
-2026-09-11T14:15:31.701838+05:30	Razorpay	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/razorpay/jobs?content=true
-2026-09-11T14:15:32.167063+05:30	Rivigo	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/rivigo/jobs?content=true
-2026-09-11T14:15:36.842446+05:30	Salesken	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/salesken/jobs?content=true
-2026-09-11T14:15:36.903534+05:30	Scaler	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/scaler/jobs?content=true
-2026-09-11T14:15:36.988746+05:30	Setu	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/setu/jobs?content=true
-2026-09-11T14:15:37.264228+05:30	Shadowfax	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shadowfax/jobs?content=true
-2026-09-11T14:15:37.336716+05:30	Signzy	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/signzy/jobs?content=true
-2026-09-11T14:15:37.336830+05:30	Simplilearn	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/simplilearn/jobs?content=true
-2026-09-11T14:15:37.348807+05:30	Sprinklr	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sprinklr/jobs?content=true
-2026-09-11T14:15:37.454122+05:30	Teachmint	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/teachmint/jobs?content=true
-2026-09-11T14:15:37.681438+05:30	Tiger Analytics	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tigeranalytics/jobs?content=true
-2026-09-11T14:15:37.785447+05:30	Unacademy	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/unacademy/jobs?content=true
-2026-09-11T14:15:37.840909+05:30	Uniphore	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/uniphore/jobs?content=true
-2026-09-11T14:15:38.310101+05:30	upGrad	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/upgrad/jobs?content=true
-2026-09-11T14:15:43.002111+05:30	Vedantu	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vedantu/jobs?content=true
-2026-09-11T14:15:43.048777+05:30	Vyapar	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vyapar/jobs?content=true
-2026-09-11T14:15:43.384943+05:30	WebEngage	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/webengage/jobs?content=true
-2026-09-11T14:15:43.418677+05:30	Whatfix	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/whatfix/jobs?content=true
-2026-09-11T14:15:43.463098+05:30	Yubi (CredAvenue)	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/yubi/jobs?content=true
 2026-09-11T14:15:43.533994+05:30	Zivame	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/zivame/jobs?content=true
 2026-09-11T14:15:43.714117+05:30	Zowork	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/zowork/jobs?content=true
 2026-09-11T14:15:44.680104+05:30	5Paisa Capital	HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/5paisa?mode=json
@@ -5052,3 +4998,58 @@
 2026-12-07T08:16:10.012021+05:30	DXC Technology	HTTPError: 429 Client Error: Too Many Requests for url: https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs
 2026-12-07T08:16:10.012159+05:30	Virtusa	HTTPError: 503 Server Error: Service Unavailable for url: https://virtusapolaris.referrals.selectminds.com/jobs/search
 2026-12-07T08:16:10.012195+05:30	Unisys	HTTPError: 429 Client Error: Too Many Requests for url: https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs
+2026-12-07T19:15:10.268901+05:30	Abnormal Security	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true
+2026-12-07T19:15:10.269590+05:30	Apollo.io	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true
+2026-12-07T19:15:11.527277+05:30	Headout	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutcareers/jobs?content=true
+2026-12-07T19:15:23.126134+05:30	Getinz	ValueError: no Freshteam account 'getinz-people' any more - find the new board
+2026-12-07T19:15:23.126434+05:30	Cisco	HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs
+2026-12-07T19:15:23.128732+05:30	Intel	HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+2026-12-07T19:15:23.132503+05:30	NVIDIA	HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+2026-12-07T19:15:23.134610+05:30	Thomson Reuters	HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs
+2026-12-07T19:15:23.134658+05:30	F5	HTTPError: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs
+2026-12-07T19:15:23.134710+05:30	PTC	HTTPError: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs
+2026-12-07T19:15:23.134750+05:30	Agilent	HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs
+2026-12-07T19:15:23.134787+05:30	AVEVA	HTTPError: 429 Client Error: Too Many Requests for url: https://aveva.wd3.myworkdayjobs.com/wday/cxs/aveva/AVEVA_careers/jobs
+2026-12-07T19:15:23.134824+05:30	Kyndryl	HTTPError: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs
+2026-12-07T19:15:23.134854+05:30	Lloyds Technology Centre	HTTPError: 429 Client Error: Too Many Requests for url: https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/Lloyds_Technology_Centre/jobs
+2026-12-07T19:15:23.134885+05:30	Carelon Global Solutions	HTTPError: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/carelonglobal_in/jobs
+2026-12-07T19:15:23.134914+05:30	Assurant	HTTPError: 429 Client Error: Too Many Requests for url: https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/Assurant_Careers/jobs
+2026-12-07T19:15:23.134945+05:30	R1 RCM	HTTPError: 429 Client Error: Too Many Requests for url: https://r1rcm.wd1.myworkdayjobs.com/wday/cxs/r1rcm/R1RCM/jobs
+2026-12-07T19:15:23.134983+05:30	Astreya	HTTPError: 429 Client Error: Too Many Requests for url: https://astreya.wd5.myworkdayjobs.com/wday/cxs/astreya/life-at-astreya-opportunities/jobs
+2026-12-07T19:15:23.135018+05:30	Hyreo	HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hyreo/jobs?content=true
+2026-12-07T19:15:23.135303+05:30	GlobalFoundries	HTTPError: 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs
+2026-12-07T19:15:23.135356+05:30	ReliaQuest	HTTPError: 429 Client Error: Too Many Requests for url: https://reliaquest.wd5.myworkdayjobs.com/wday/cxs/reliaquest/ReliaQuest_Careers/jobs
+2026-12-07T19:15:23.135391+05:30	Airbus	HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
+2026-12-07T19:15:23.135425+05:30	Synchrony Financial	HTTPError: 429 Client Error: Too Many Requests for url: https://synchronyfinancial.wd5.myworkdayjobs.com/wday/cxs/synchronyfinancial/careers/jobs
+2026-12-07T19:15:27.791003+05:30	Walmart Global Tech	HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+2026-12-07T19:15:27.791554+05:30	SS&C Technologies	HTTPError: 429 Client Error: Too Many Requests for url: https://ssctech.wd1.myworkdayjobs.com/wday/cxs/ssctech/SSCTechnologies/jobs
+2026-12-07T19:15:27.791699+05:30	Synechron	HTTPError: 429 Client Error: Too Many Requests for url: https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs
+2026-12-07T19:15:27.791826+05:30	Fractal Analytics	HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs
+2026-12-07T19:15:27.791886+05:30	Visa	HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs
+2026-12-07T19:15:27.791924+05:30	NXP Semiconductors	HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+2026-12-07T19:15:27.791955+05:30	Autodesk	HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs
+2026-12-07T19:15:32.295216+05:30	Accenture	HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
+2026-12-07T19:15:32.295890+05:30	Baker Hughes	HTTPError: 429 Client Error: Too Many Requests for url: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/Bakerhughes/jobs
+2026-12-07T19:15:32.295929+05:30	Chevron	HTTPError: 429 Client Error: Too Many Requests for url: https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs
+2026-12-07T19:15:32.295960+05:30	GoTo	HTTPError: 429 Client Error: Too Many Requests for url: https://goto.wd5.myworkdayjobs.com/wday/cxs/goto/GotoCareers/jobs
+2026-12-07T19:15:32.295989+05:30	Lytx	HTTPError: 429 Client Error: Too Many Requests for url: https://lytx.wd1.myworkdayjobs.com/wday/cxs/lytx/Lytx/jobs
+2026-12-07T19:15:32.296022+05:30	PayPal	HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+2026-12-07T19:15:32.296051+05:30	Shell	HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs
+2026-12-07T19:15:33.192422+05:30	Caterpillar	HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs
+2026-12-07T19:15:33.192666+05:30	Citi	HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
+2026-12-07T19:15:33.194046+05:30	HPE	HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs
+2026-12-07T19:15:33.194499+05:30	Cardinal Health	HTTPError: 429 Client Error: Too Many Requests for url: https://cardinalhealth.wd1.myworkdayjobs.com/wday/cxs/cardinalhealth/Ext/jobs
+2026-12-07T19:15:33.195651+05:30	Alcon	HTTPError: 429 Client Error: Too Many Requests for url: https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs
+2026-12-07T19:15:49.183690+05:30	GE Vernova	HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs
+2026-12-07T19:15:50.335183+05:30	NTT Global Data Centers	HTTPError: 429 Client Error: Too Many Requests for url: https://nttglobaldatacenters.wd501.myworkdayjobs.com/wday/cxs/nttglobaldatacenters/External/jobs
+2026-12-07T19:15:50.335918+05:30	Q2 Software	HTTPError: 429 Client Error: Too Many Requests for url: https://q2ebanking.wd5.myworkdayjobs.com/wday/cxs/q2ebanking/Q2/jobs
+2026-12-07T19:15:50.335975+05:30	State Street	HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs
+2026-12-07T19:16:08.780170+05:30	PwC	HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs
+2026-12-07T19:16:08.780816+05:30	Lowe's	HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs
+2026-12-07T19:16:08.780917+05:30	JioStar	HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs
+2026-12-07T19:16:08.780962+05:30	o9 Solutions	HTTPError: 429 Client Error: Too Many Requests for url: https://o9solutions.wd5.myworkdayjobs.com/wday/cxs/o9solutions/o9SolutionsExternal/jobs
+2026-12-07T19:24:44.794702+05:30	NTT DATA	HTTPError: 429 Client Error: Too Many Requests for url: https://nttlimited.wd3.myworkdayjobs.com/wday/cxs/nttlimited/NTT_Careers/jobs
+2026-12-07T19:24:44.794945+05:30	DXC Technology	HTTPError: 429 Client Error: Too Many Requests for url: https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs
+2026-12-07T19:24:44.795047+05:30	Virtusa	HTTPError: 503 Server Error: Service Unavailable for url: https://virtusapolaris.referrals.selectminds.com/jobs/search
+2026-12-07T19:24:44.795086+05:30	Unisys	HTTPError: 429 Client Error: Too Many Requests for url: https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs
+2026-12-07T19:25:53.570240+05:30	Broadcom	JD fetch failed (HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/job/IND-Hyderabad-115-IT-Park-A); shown as title-only
